@@ -1,0 +1,43 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#050510;
+    color:white;
+    overflow-x:hidden;
+}
+
+.scroll-top{
+    position:fixed;
+    bottom:30px;
+    right:30px;
+
+    width:55px;
+    height:55px;
+
+    border:none;
+    border-radius:50%;
+
+    background:#7c3aed;
+    color:white;
+
+    font-size:20px;
+    cursor:pointer;
+
+    box-shadow:0 0 20px rgba(124,58,237,.5);
+
+    transition:.3s;
+}
+
+.scroll-top:hover{
+    transform:translateY(-5px);
+    background:#8b5cf6;
+}

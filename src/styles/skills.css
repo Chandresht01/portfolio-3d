@@ -1,0 +1,27 @@
+.skill-card p{
+    margin-top:10px;
+    text-align:right;
+    color:#bdbdbd;
+    font-size:14px;
+    font-weight:600;
+}
+
+.skill-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+}
+
+.skill-header span{
+    color:#7c3aed;
+    font-weight:bold;
+}
+
+@media (max-width:768px){
+
+.skills-grid{
+    grid-template-columns:1fr;
+}
+
+}

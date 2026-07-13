@@ -1,0 +1,16 @@
+@media (max-width:768px){
+
+.services{
+    padding:70px 20px;
+}
+
+.services-grid{
+    grid-template-columns:1fr;
+    gap:20px;
+}
+
+.service-card{
+    width:100%;
+}
+
+}
